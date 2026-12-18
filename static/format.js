@@ -340,6 +340,7 @@ function formatEventLine(event) {
         case "wunendo": return `${nation(event.actor)} withdrew its endorsement from ${nation(event.receptor)}`;
         case "secenter": return `${nation(event.actor)} entered the World Assembly Secretariat election`;
         case "secvote": return `${nation(event.actor)} voted for ${nation(event.receptor)} in round ${event.data[0]} of the WASec election`;
+        case "rcvote": return `${nation(event.actor)} voted in round ${event.data[0]} of the WASec election`;
         case "secrvote": return `${nation(event.actor)} removed its vote in round ${event.data[0]} of the WASec election`;
         case "secelect": return `${nation(event.receptor)} was elected to the World Assembly Secretariat`;
         case "zhorde": return `${nation(event.receptor)} was ravaged by a Zombie ${event.data[0]} Horde from ${nation(event.actor)}, infecting ${event.data[1]} million survivors`;

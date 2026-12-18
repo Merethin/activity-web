@@ -171,7 +171,8 @@ impl UIParameters {
                 ]),
                 UIGroup::new("Secretariat", vec![
                     UIItem::new("secenter", "Nation Entered WASec Election", None),
-                    UIItem::new("secvote", "Nation Voted in WASec Election", None),
+                    UIItem::new("secvote", "Nation Voted in WASec Election (Old)", None),
+                    UIItem::new("rcvote", "Nation Voted in WASec Election (New)", None),
                     UIItem::new("secrvote", "Nation Removed Vote in WASec Election", None),
                     UIItem::new("secelect", "Nation Elected to Secretariat", None),
                 ]),
